@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Хранилище KoreanModel" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="menu">
+    <Key>
+      <PropertyRef Name="DishId" />
+    </Key>
+    <Property Name="DishId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="DishName" Type="nvarchar" MaxLength="50" />
+    <Property Name="DishPrice" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="DishWeight" Type="int" />
+    <Property Name="DishDescription" Type="nvarchar" MaxLength="500" />
+    <Property Name="DishType" Type="nvarchar" MaxLength="20" />
+    <Property Name="DishImage" Type="nvarchar" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="messagess">
+    <Key>
+      <PropertyRef Name="MessageID" />
+    </Key>
+    <Property Name="MessageID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserID" Type="int" />
+    <Property Name="Text" Type="nvarchar(max)" />
+    <Property Name="Timestamp" Type="datetime" />
+  </EntityType>
+  <EntityType Name="orders">
+    <Key>
+      <PropertyRef Name="OrderID" />
+    </Key>
+    <Property Name="OrderID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserOID" Type="int" />
+    <Property Name="BookingDatetime" Type="smalldatetime" />
+    <Property Name="TableOID" Type="int" />
+    <Property Name="UserEmail" Type="nvarchar" MaxLength="30" />
+    <Property Name="Wishes" Type="nvarchar" MaxLength="200" />
+    <Property Name="OrderStatus" Type="int" />
+  </EntityType>
+  <EntityType Name="restables">
+    <Key>
+      <PropertyRef Name="TableID" />
+    </Key>
+    <Property Name="TableID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="OrdinalNumber" Type="smallint" />
+  </EntityType>
+  <EntityType Name="reviews">
+    <Key>
+      <PropertyRef Name="ReviewID" />
+    </Key>
+    <Property Name="ReviewID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserRID" Type="int" />
+    <Property Name="ReviewText" Type="nvarchar" MaxLength="500" />
+    <Property Name="ReviewImage" Type="nvarchar" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="users">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="UserID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserLogin" Type="nvarchar" MaxLength="20" />
+    <Property Name="UserPassword" Type="nvarchar" MaxLength="20" />
+    <Property Name="UserAffiliation" Type="nvarchar" MaxLength="13" />
+  </EntityType>
+  <Association Name="FK__messagess__UserI__45F365D3">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="messagess" Type="Self.messagess" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="messagess">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__orders__TableOID__3F466844">
+    <End Role="restables" Type="Self.restables" Multiplicity="0..1" />
+    <End Role="orders" Type="Self.orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="restables">
+        <PropertyRef Name="TableID" />
+      </Principal>
+      <Dependent Role="orders">
+        <PropertyRef Name="TableOID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__orders__UserOID__3E52440B">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="orders" Type="Self.orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="orders">
+        <PropertyRef Name="UserOID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__reviews__UserRID__4316F928">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="reviews" Type="Self.reviews" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="reviews">
+        <PropertyRef Name="UserRID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Хранилище KoreanModelContainer">
+    <EntitySet Name="menu" EntityType="Self.menu" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="messagess" EntityType="Self.messagess" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="orders" EntityType="Self.orders" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="restables" EntityType="Self.restables" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="reviews" EntityType="Self.reviews" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="users" EntityType="Self.users" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK__messagess__UserI__45F365D3" Association="Self.FK__messagess__UserI__45F365D3">
+      <End Role="users" EntitySet="users" />
+      <End Role="messagess" EntitySet="messagess" />
+    </AssociationSet>
+    <AssociationSet Name="FK__orders__TableOID__3F466844" Association="Self.FK__orders__TableOID__3F466844">
+      <End Role="restables" EntitySet="restables" />
+      <End Role="orders" EntitySet="orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK__orders__UserOID__3E52440B" Association="Self.FK__orders__UserOID__3E52440B">
+      <End Role="users" EntitySet="users" />
+      <End Role="orders" EntitySet="orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK__reviews__UserRID__4316F928" Association="Self.FK__reviews__UserRID__4316F928">
+      <End Role="users" EntitySet="users" />
+      <End Role="reviews" EntitySet="reviews" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

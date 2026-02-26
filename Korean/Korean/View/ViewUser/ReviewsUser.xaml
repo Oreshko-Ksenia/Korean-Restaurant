@@ -1,0 +1,72 @@
+﻿<UserControl x:Class="Korean.View.ViewUser.ReviewsUser"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Korean.View.ViewUser"
+             xmlns:controls="clr-namespace:Microsoft.Toolkit.Wpf.UI.Controls;assembly=Microsoft.Toolkit.Wpf.UI.Controls"
+             xmlns:m="clr-namespace:Microsoft.Maps.MapControl.WPF;assembly=Microsoft.Maps.MapControl.WPF"
+              Cursor="D:\УЧЁБА\КУРСАЧ_ООП\Korean\Korean\Materials\Onigiricursor\normal.cur"
+             mc:Ignorable="d" 
+             d:DesignHeight="650" d:DesignWidth="950"
+             HorizontalAlignment="Center"
+             x:Name="InfoControl">
+    <Grid>
+        <Border Grid.Column="0" Style="{StaticResource BackgroundStyleControl}" Margin="244,0,0,0">
+            <Grid x:Name="GridInfo" Width="950">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="2*"/>
+                    <RowDefinition Height="3*"/>
+                </Grid.RowDefinitions>
+                <Grid Grid.Row="0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="1*"/>
+                        <RowDefinition Height="5*"/>
+                        <RowDefinition Height="10*"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="20*"/>
+                        <ColumnDefinition Width="20*"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid Grid.Row="1" Grid.Column="1" VerticalAlignment="Bottom"/>
+                    <Grid Grid.Row="1" Grid.Column="2"/>
+                    <Grid Grid.Row="2" Grid.Column="2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="127*"/>
+                            <ColumnDefinition Width="8*"/>
+                        </Grid.ColumnDefinitions>
+                    </Grid>
+                    <Button x:Name="add" Content="{DynamicResource Rev}" Style="{StaticResource UsualButton}" Width="147" Height="30" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,10,317,0" Click="add_Click" Grid.ColumnSpan="2" Grid.RowSpan="2"/>
+                </Grid>
+                <Grid Grid.Row="2" Grid.ColumnSpan="2">
+                    <TextBlock Text="{DynamicResource Comments}" Margin="10,-213,256,10" FontSize="18"/>
+                    <ScrollViewer VerticalScrollBarVisibility="Hidden" Margin="10,-168,447,133"/>
+                    <ItemsControl x:Name="nood" Background="Transparent" Margin="10,-196,273,195">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <WrapPanel/>
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border Margin="5"
+                                            Padding="10">
+                                    <StackPanel Background="Transparent" Orientation="Horizontal" Height="150" Margin="5" VerticalAlignment="Top">
+                                        <Image Source="{Binding ReviewImage}" Width="150" Height="150" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+                                        <TextBlock Text="{Binding ReviewText}" FontFamily="/Assets/Fonts/#CormorantGaramond Regular" TextAlignment="Left" FontSize="16" Style="{StaticResource WrapText}"  Width="680" VerticalAlignment="Center" Margin="10,0" Height="150"/>
+                                    </StackPanel>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <TextBlock TextWrapping="Wrap" Text="{DynamicResource OurContacts}" VerticalAlignment="Bottom" FontSize="14" Margin="0,0,838,56" HorizontalAlignment="Right"  />
+                    <TextBlock TextAlignment="Left" TextWrapping="Wrap" Text="{DynamicResource Contacts}" Width="587" HorizontalAlignment="Right" Margin="0,0,353,-27" Padding="5" 
+                                   VerticalAlignment="Bottom" Height="78" FontSize="12" Style="{StaticResource BlackText}"/>
+                </Grid>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

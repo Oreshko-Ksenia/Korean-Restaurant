@@ -1,0 +1,28 @@
+﻿<Window x:Class="Korean.View.ViewAdmin.ConfirmOrderAdmin"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        Cursor="D:\УЧЁБА\КУРСАЧ_ООП\Korean\Korean\Materials\Onigiricursor\normal.cur"
+        xmlns:local="clr-namespace:Korean.View.ViewAdmin"
+        mc:Ignorable="d"
+        x:Name="Confirm"
+        Height="150"
+        Width="300"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        BorderBrush="#A60000"
+        BorderThickness="4">
+    <Grid>
+        <Border Style="{StaticResource BackgroundStyleControl}">
+            <Grid>
+                <TextBlock Text="{DynamicResource Confirm}" Style="{StaticResource BlackText}" VerticalAlignment="Top" Margin="0,50,0,0"/>
+                <Button Style="{StaticResource UsualButton}" Content="{DynamicResource Yes}" Width="50" Height="25" HorizontalAlignment="Left" Margin="60,70,0,0" Click="Button_Click_1"/>
+                <Button Style="{StaticResource UsualButton}" Content="{DynamicResource No}" Width="50" Height="25" HorizontalAlignment="Right" Margin="0,70,60,0" Click="Button_Click"/>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

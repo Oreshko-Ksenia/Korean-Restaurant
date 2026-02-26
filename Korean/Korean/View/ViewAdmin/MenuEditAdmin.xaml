@@ -1,0 +1,67 @@
+﻿<Window x:Class="Korean.View.ViewAdmin.MenuEditAdmin"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        Cursor="D:\УЧЁБА\КУРСАЧ_ООП\Korean\Korean\Materials\Onigiricursor\normal.cur"
+        xmlns:local="clr-namespace:Korean.View.ViewAdmin"
+        xmlns:local1="clr-namespace:Korean.ViewModel"
+        mc:Ignorable="d"
+        Title="EditMenu"
+        x:Name="EditMenuWindow"
+        Height="650"
+        Width="524"
+        BorderBrush="#A60000"
+        BorderThickness="4"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        >
+
+    <Window.DataContext>
+        <local1:AppViewModel />
+    </Window.DataContext>
+    <Grid>
+
+        <Border Style="{StaticResource BackgroundStyleControl}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="2*" />
+                    <RowDefinition Height="1*" />
+                    <RowDefinition Height="1*" />
+                    <RowDefinition Height="1*" />
+                    <RowDefinition Height="1*" />
+                    <RowDefinition Height="1*" />
+                    <RowDefinition Height="1*" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="950"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Style="{StaticResource BlackText}" Grid.Row="3" Grid.Column="0" Text="{DynamicResource Picture}" Margin="30,60,834,0" VerticalAlignment="Top" Height="22" Grid.RowSpan="2" />
+                <TextBlock Style="{StaticResource BlackText}" Grid.Column="0" Text="{DynamicResource Dish}" Margin="-20,0,772,0" Height="22" />
+                <TextBlock Style="{StaticResource BlackText}" Grid.Column="0" Text="{DynamicResource Price}" Margin="-6,131,870,0" VerticalAlignment="Top" Height="22" />
+                <TextBlock Style="{StaticResource BlackText}" Grid.Row="1" Grid.Column="0" Text="{DynamicResource Weight}" Margin="-10,26,874,0" VerticalAlignment="Top" Height="22" />
+                <TextBlock Style="{StaticResource BlackText}" Grid.Row="2" Grid.Column="0" Text="{DynamicResource Desc}" Margin="16,15,848,0" VerticalAlignment="Top" Height="21" />
+                <TextBlock Style="{StaticResource BlackText}" Grid.Row="2" Grid.Column="0" Text="{DynamicResource Type}" Margin="-6,75,870,0" VerticalAlignment="Top" Grid.RowSpan="2" Height="21" />
+
+                <Image x:Name="imgDynamic" Grid.Row="4" HorizontalAlignment="Left" Width="150" Margin="63,32,0,59" Grid.RowSpan="3"/>
+                <Button Grid.Row="5" Margin="239,0,0,0" Style="{StaticResource UsualButton}" Content="{DynamicResource Upload}" Click="BtnLoadClick" Height="30" VerticalAlignment="Top" RenderTransformOrigin="-3.359,0.637" HorizontalAlignment="Left" Width="100"/>
+                <TextBox x:Name="t1" Text="{Binding DishName}" BorderBrush="#A60000" Width="270" HorizontalAlignment="Left" Margin="181,66,0,66" TextWrapping="Wrap"/>
+                <TextBox x:Name="t2" Text="{Binding DishPrice}"  BorderBrush="#A60000" Width="270" HorizontalAlignment="Left" Margin="181,122,0,10" TextWrapping="Wrap"/>
+                <TextBox x:Name="t3" Text="{Binding DishWeight}" BorderBrush="#A60000"  Grid.Row="1" Width="270" HorizontalAlignment="Left" Margin="181,22,0,30" TextWrapping="Wrap"/>
+                <TextBox x:Name="t4" Text="{Binding DishDescription}" BorderBrush="#A60000"   Grid.Row="2" Width="270" HorizontalAlignment="Left" Margin="181,10,0,39" TextWrapping="Wrap"/>
+                <ComboBox Grid.Row="2" Width="155" HorizontalAlignment="Left" Margin="184,72,0,62" x:Name="ComboTypes" IsReadOnly="True" SelectionChanged="ComboTypes_SelectionChanged" IsDropDownOpen="True" Grid.RowSpan="2">
+                    <ComboBoxItem Name="Закуска" Content="{DynamicResource Snack}"/>
+                    <ComboBoxItem Name="Основное_блюдо" Content="{DynamicResource Main_course}"/>
+                    <ComboBoxItem Name="Лапша" Content="{DynamicResource NoodlesText}"/>
+                    <ComboBoxItem Name="Суп" Content="{DynamicResource SoupText}"/>
+                    <ComboBoxItem Name="Мясное_блюдо" Content="{DynamicResource Meat_dish}"/>
+                    <ComboBoxItem  Name="Ферментированное_блюдо" Content="{DynamicResource Fermented_dish}"/>
+                </ComboBox>
+                <Button Content="{DynamicResource Save}" Style="{StaticResource UsualButton}" Grid.Row="6" x:Name="BtnSave" Click="BtnSave_Click" Margin="347,10,475,20"/>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

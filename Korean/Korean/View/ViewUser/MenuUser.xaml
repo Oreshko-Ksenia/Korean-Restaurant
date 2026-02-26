@@ -1,0 +1,75 @@
+﻿<UserControl x:Class="Korean.View.ViewUser.MenuUser"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+              Cursor="D:\УЧЁБА\КУРСАЧ_ООП\Korean\Korean\Materials\Onigiricursor\normal.cur"
+        xmlns:local1="clr-namespace:Korean.ViewModel"
+        mc:Ignorable="d"
+        Height="650"
+        Width="770"
+        Background="White">
+    <Grid Margin="128,0,0,0">
+        <Border Style="{StaticResource BackgroundStyleControl}" HorizontalAlignment="Center" Width="865">
+            <Grid x:Name="GridMenuu" Margin="82,0,0,0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="2*"/>
+                    <RowDefinition Height="0.5*"/>
+                    <RowDefinition Height="17*"/>
+                    <RowDefinition Height="0.3*"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1*"/>
+                    <ColumnDefinition Width="20*"/>
+                    <ColumnDefinition Width="1*"/>
+                </Grid.ColumnDefinitions>
+
+                <Grid Grid.Row="0" Grid.Column="1" Margin="0,0,0,8" Grid.RowSpan="2">
+                    <TextBlock Text="{DynamicResource DonburiText}" Style="{StaticResource BlackText}" Margin="-94,0,94,0" FontSize="25"/>
+                    <TextBox x:Name="SearchTextBox" Background="pink" BorderBrush="Red" BorderThickness="1" FontSize="14" FontWeight="Normal" Padding="5" Margin="414,42,81,0" />
+                    <Button  Content="{DynamicResource Search}" Click="SearchButton_Click" Margin="0,42,298,0" BorderBrush="Red" BorderThickness="1" HorizontalAlignment="Right" VerticalAlignment="Top" Width="52" Height="32" Background="Pink" Foreground="Red" />
+                </Grid>
+                <Grid Grid.Row="2" Grid.Column="1">
+                    <ScrollViewer VerticalScrollBarVisibility="Hidden" Margin="-26,0,27,0">
+                        <ItemsControl x:Name="DishesMenu" Background="Transparent" Width="588" RenderTransformOrigin="0.5,0.5">
+                            <ItemsControl.RenderTransform>
+                                <TransformGroup>
+                                    <ScaleTransform/>
+                                    <SkewTransform AngleY="0.424"/>
+                                    <RotateTransform/>
+                                    <TranslateTransform Y="2.793"/>
+                                </TransformGroup>
+                            </ItemsControl.RenderTransform>
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <WrapPanel/>
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Margin="10"
+                                            Padding="10"
+                                            Height="auto">
+                                        <StackPanel Background="Transparent">
+                                            <Image Source="{Binding DishImage}" Width="225" Height="225" Margin="0,0,0,5"/>
+                                            <TextBlock FontFamily="/Materials/Fonts/#CormorantGaramond Regular" TextAlignment="Center" FontSize="14" Style="{StaticResource WrapText}" Text="{Binding DishName}" Width="225" Margin="0,0,0,15"/>
+                                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,3" >
+                                                <TextBlock FontFamily="/Materials/Fonts/#CormorantGaramond Regular" TextAlignment="Left" FontSize="14" Style="{StaticResource BlackText}" Text="{DynamicResource Weighty}" Width="60" Margin="0,0,0,0"/>
+                                                <TextBlock FontFamily="/Materials/Fonts/#CormorantGaramond Regular" TextAlignment="Right" FontSize="14" Style="{StaticResource BlackText}" Text="{Binding DishWeight}" Width="150" Margin="0 0 0 0"/>
+                                                <TextBlock FontFamily="/Materials/Fonts/#CormorantGaramond Regular" TextAlignment="Left" FontSize="14" Style="{StaticResource BlackText}" Text="{DynamicResource Grams}" Width="15" Margin="0 0 0 0"/>
+                                            </StackPanel>
+                                            <TextBlock FontFamily="/Materials/Fonts/#CormorantGaramond Regular" TextAlignment="Left" FontSize="14" Style="{StaticResource BlackText}" Text="{DynamicResource Descy}" Width="225" Margin="0,0,0,3"/>
+                                            <TextBlock FontFamily="/Materials/Fonts/#CormorantGaramond Regular" TextAlignment="Left" FontSize="14" Style="{StaticResource BlackText}" Text="{Binding DishDescription}" Width="225" Height="Auto"/>
+                                        </StackPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </Grid>
+
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

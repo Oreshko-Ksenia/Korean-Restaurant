@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="KoreanModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="menu">
+    <Key>
+      <PropertyRef Name="DishId" />
+    </Key>
+    <Property Name="DishId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="DishName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DishPrice" Type="Decimal" Precision="5" Scale="2" />
+    <Property Name="DishWeight" Type="Int32" />
+    <Property Name="DishDescription" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="DishType" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="DishImage" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="messagess">
+    <Key>
+      <PropertyRef Name="MessageID" />
+    </Key>
+    <Property Name="MessageID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserID" Type="Int32" />
+    <Property Name="Text" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Timestamp" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="users" Relationship="Self.FK__messagess__UserI__45F365D3" FromRole="messagess" ToRole="users" />
+  </EntityType>
+  <EntityType Name="orders">
+    <Key>
+      <PropertyRef Name="OrderID" />
+    </Key>
+    <Property Name="OrderID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserOID" Type="Int32" />
+    <Property Name="BookingDatetime" Type="DateTime" Precision="0" />
+    <Property Name="TableOID" Type="Int32" />
+    <Property Name="UserEmail" Type="String" MaxLength="30" FixedLength="false" Unicode="true" />
+    <Property Name="Wishes" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="OrderStatus" Type="Int32" />
+    <NavigationProperty Name="restables" Relationship="Self.FK__orders__TableOID__3F466844" FromRole="orders" ToRole="restables" />
+    <NavigationProperty Name="users" Relationship="Self.FK__orders__UserOID__3E52440B" FromRole="orders" ToRole="users" />
+  </EntityType>
+  <EntityType Name="restables">
+    <Key>
+      <PropertyRef Name="TableID" />
+    </Key>
+    <Property Name="TableID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="OrdinalNumber" Type="Int16" />
+    <NavigationProperty Name="orders" Relationship="Self.FK__orders__TableOID__3F466844" FromRole="restables" ToRole="orders" />
+  </EntityType>
+  <EntityType Name="reviews">
+    <Key>
+      <PropertyRef Name="ReviewID" />
+    </Key>
+    <Property Name="ReviewID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserRID" Type="Int32" />
+    <Property Name="ReviewText" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="ReviewImage" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="users" Relationship="Self.FK__reviews__UserRID__4316F928" FromRole="reviews" ToRole="users" />
+  </EntityType>
+  <EntityType Name="users">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="UserID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserLogin" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="UserPassword" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="UserAffiliation" Type="String" MaxLength="13" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="messagess" Relationship="Self.FK__messagess__UserI__45F365D3" FromRole="users" ToRole="messagess" />
+    <NavigationProperty Name="orders" Relationship="Self.FK__orders__UserOID__3E52440B" FromRole="users" ToRole="orders" />
+    <NavigationProperty Name="reviews" Relationship="Self.FK__reviews__UserRID__4316F928" FromRole="users" ToRole="reviews" />
+  </EntityType>
+  <Association Name="FK__messagess__UserI__45F365D3">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="messagess" Type="Self.messagess" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="messagess">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__orders__TableOID__3F466844">
+    <End Role="restables" Type="Self.restables" Multiplicity="0..1" />
+    <End Role="orders" Type="Self.orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="restables">
+        <PropertyRef Name="TableID" />
+      </Principal>
+      <Dependent Role="orders">
+        <PropertyRef Name="TableOID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__orders__UserOID__3E52440B">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="orders" Type="Self.orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="orders">
+        <PropertyRef Name="UserOID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__reviews__UserRID__4316F928">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="reviews" Type="Self.reviews" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="reviews">
+        <PropertyRef Name="UserRID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Korean_Entities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="menu" EntityType="Self.menu" />
+    <EntitySet Name="messagess" EntityType="Self.messagess" />
+    <EntitySet Name="orders" EntityType="Self.orders" />
+    <EntitySet Name="restables" EntityType="Self.restables" />
+    <EntitySet Name="reviews" EntityType="Self.reviews" />
+    <EntitySet Name="users" EntityType="Self.users" />
+    <AssociationSet Name="FK__messagess__UserI__45F365D3" Association="Self.FK__messagess__UserI__45F365D3">
+      <End Role="users" EntitySet="users" />
+      <End Role="messagess" EntitySet="messagess" />
+    </AssociationSet>
+    <AssociationSet Name="FK__orders__TableOID__3F466844" Association="Self.FK__orders__TableOID__3F466844">
+      <End Role="restables" EntitySet="restables" />
+      <End Role="orders" EntitySet="orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK__orders__UserOID__3E52440B" Association="Self.FK__orders__UserOID__3E52440B">
+      <End Role="users" EntitySet="users" />
+      <End Role="orders" EntitySet="orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK__reviews__UserRID__4316F928" Association="Self.FK__reviews__UserRID__4316F928">
+      <End Role="users" EntitySet="users" />
+      <End Role="reviews" EntitySet="reviews" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

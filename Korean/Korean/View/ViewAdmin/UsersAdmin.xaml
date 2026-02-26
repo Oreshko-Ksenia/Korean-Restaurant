@@ -1,0 +1,51 @@
+﻿<UserControl x:Class="Korean.View.ViewAdmin.UsersAdmin"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Korean.View.ViewAdmin"
+      mc:Ignorable="d" 
+        Height="650"
+        Width="950"
+      HorizontalAlignment="Center"
+      x:Name="Menu"
+      IsVisibleChanged="Users_IsVisibleChanged"
+              Cursor="D:\УЧЁБА\КУРСАЧ_ООП\Korean\Korean\Materials\Onigiricursor\normal.cur">
+
+    <Grid>
+        <Grid x:Name="MainGrid" >
+            <Border Grid.Column="0" Style="{StaticResource BackgroundStyleControl}" Margin="60,0,0,0">
+                <Grid  Width="950">
+
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="30*"/>
+                        <ColumnDefinition Width="1*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="0.9*"/>
+                        <RowDefinition Height="8*"/>
+                        <RowDefinition Height="0.1*"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Background="Transparent" Grid.Row="1" Grid.Column="1" Margin="0,5,0,0" >
+                        <Grid Background="Transparent" Margin="0,0,191,-24">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="10*"/>
+                                <RowDefinition Height="0.2*"/>
+                            </Grid.RowDefinitions>
+                            <DataGrid AutoGenerateColumns="False" IsReadOnly="True" Background="Transparent" x:Name="DGridUsers" Margin="33,5,-24,100">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn ElementStyle="{StaticResource WrapText}" Header="{DynamicResource Login}" Binding="{Binding UserLogin}" Width="*"></DataGridTextColumn>
+                                    <DataGridTextColumn ElementStyle="{StaticResource WrapText}" Header="{DynamicResource Password}" Binding="{Binding UserPassword}" Width="*"></DataGridTextColumn>
+
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <Button Style="{StaticResource UsualButton}" Width="121" Height="30" Margin="395,512,0,43" Content="{DynamicResource Add}" HorizontalAlignment="Left" x:Name="BtnAdd" Click="BtnAdd_Click"/>
+                        </Grid>
+                    </Grid>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

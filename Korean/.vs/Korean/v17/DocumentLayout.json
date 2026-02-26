@@ -1,0 +1,770 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\obj\\Debug\\View\\ViewAdmin\\AdminWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Korean\\obj\\Debug\\View\\ViewAdmin\\AdminWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\\u043A\u0443\u0440\u0441\u0430\u0447_\u043E\u043E\u043F\\korean\\korean\\view\\viewuser\\ordersuser.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewuser\\ordersuser.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\obj\\Debug\\View\\MainView.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Korean\\obj\\Debug\\View\\MainView.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewuser\\userwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewuser\\userwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewuser\\ordersuser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewuser\\ordersuser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewuser\\reserveuser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewuser\\reserveuser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\model\\database.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\model\\database.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\model\\database.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\model\\database.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\viewmodel\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\viewmodel\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\viewmodel\\appviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\viewmodel\\appviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\ordersadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\ordersadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewkitchen\\kitchenmessage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewkitchen\\kitchenmessage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewuser\\userwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewuser\\userwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\authorization.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\authorization.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\menueditadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\menueditadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\menuadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\menuadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\menueditadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\menueditadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewuser\\menuuser.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewuser\\menuuser.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewuser\\menuuser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewuser\\menuuser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\confirmorderadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\confirmorderadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\model\\database.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\model\\database.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewuser\\reviewsuser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewuser\\reviewsuser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\register.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\register.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewuser\\reveiwsadduser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewuser\\reveiwsadduser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewkitchen\\kitchenwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewkitchen\\kitchenwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\userseditadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\userseditadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\usersadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\usersadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\reserveeditadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\reserveeditadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\reserveadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\reserveadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\menuadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\menuadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\confirmorderadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\confirmorderadmin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\adminmessage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\adminmessage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\message.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\message.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\viewmodel\\reserveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\viewmodel\\reserveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewuser\\reveiwsadduser.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewuser\\reveiwsadduser.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\obj\\Debug\\View\\ViewAdmin\\MenuEditAdmin.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Korean\\obj\\Debug\\View\\ViewAdmin\\MenuEditAdmin.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\userseditadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\userseditadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\usersadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\usersadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewkitchen\\kitchenwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewkitchen\\kitchenwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\korean\\view\\viewadmin\\reserveadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA7DD2-2647-4EDE-A5EB-2AEB83001816}|Korean\\Korean.csproj|solutionrelative:korean\\view\\viewadmin\\reserveadmin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersUser.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\OrdersUser.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewUser\\OrdersUser.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\OrdersUser.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewUser\\OrdersUser.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:26:12.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminWindow.g.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\obj\\Debug\\View\\ViewAdmin\\AdminWindow.g.cs",
+              "RelativeDocumentMoniker": "Korean\\obj\\Debug\\View\\ViewAdmin\\AdminWindow.g.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\obj\\Debug\\View\\ViewAdmin\\AdminWindow.g.cs",
+              "RelativeToolTip": "Korean\\obj\\Debug\\View\\ViewAdmin\\AdminWindow.g.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:45:45.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T05:07:49.252Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainView.g.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\obj\\Debug\\View\\MainView.g.cs",
+              "RelativeDocumentMoniker": "Korean\\obj\\Debug\\View\\MainView.g.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\obj\\Debug\\View\\MainView.g.cs",
+              "RelativeToolTip": "Korean\\obj\\Debug\\View\\MainView.g.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:46:09.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\App.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\App.xaml.cs",
+              "RelativeToolTip": "Korean\\App.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADMAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T05:18:32.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserWindow.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\UserWindow.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewUser\\UserWindow.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\UserWindow.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewUser\\UserWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:17:47.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MenuEditAdmin.g.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\obj\\Debug\\View\\ViewAdmin\\MenuEditAdmin.g.cs",
+              "RelativeDocumentMoniker": "Korean\\obj\\Debug\\View\\ViewAdmin\\MenuEditAdmin.g.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\obj\\Debug\\View\\ViewAdmin\\MenuEditAdmin.g.cs",
+              "RelativeToolTip": "Korean\\obj\\Debug\\View\\ViewAdmin\\MenuEditAdmin.g.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:45:57.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UsersAdmin.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\UsersAdmin.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\UsersAdmin.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\UsersAdmin.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\UsersAdmin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:15:41.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersUser.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\OrdersUser.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewUser\\OrdersUser.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\OrdersUser.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewUser\\OrdersUser.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T04:42:31.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReserveUser.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\ReserveUser.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewUser\\ReserveUser.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\ReserveUser.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewUser\\ReserveUser.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:16:44.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Database.Context.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\Model\\Database.Context.cs",
+              "RelativeDocumentMoniker": "Korean\\Model\\Database.Context.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\Model\\Database.Context.cs",
+              "RelativeToolTip": "Korean\\Model\\Database.Context.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAwwCQAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T08:47:02.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrdersAdmin.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\OrdersAdmin.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\OrdersAdmin.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\OrdersAdmin.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\OrdersAdmin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T04:27:10.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\ViewModel\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Korean\\ViewModel\\RelayCommand.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\ViewModel\\RelayCommand.cs",
+              "RelativeToolTip": "Korean\\ViewModel\\RelayCommand.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAAACIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:58:43.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Database.Context.tt",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\Model\\Database.Context.tt",
+              "RelativeDocumentMoniker": "Korean\\Model\\Database.Context.tt",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\Model\\Database.Context.tt",
+              "RelativeToolTip": "Korean\\Model\\Database.Context.tt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-05-24T08:47:01.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppViewModel.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\ViewModel\\AppViewModel.cs",
+              "RelativeDocumentMoniker": "Korean\\ViewModel\\AppViewModel.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\ViewModel\\AppViewModel.cs",
+              "RelativeToolTip": "Korean\\ViewModel\\AppViewModel.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAQwAwAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:55:51.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "KitchenWindow.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewKitchen\\KitchenWindow.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewKitchen\\KitchenWindow.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewKitchen\\KitchenWindow.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewKitchen\\KitchenWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:16:05.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MenuAdmin.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\MenuAdmin.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\MenuAdmin.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\MenuAdmin.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\MenuAdmin.xaml.cs",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAAAFMAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T05:05:29.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\App.xaml",
+              "RelativeDocumentMoniker": "Korean\\App.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\App.xaml",
+              "RelativeToolTip": "Korean\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T10:01:57.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KitchenMessage.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewKitchen\\KitchenMessage.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewKitchen\\KitchenMessage.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewKitchen\\KitchenMessage.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewKitchen\\KitchenMessage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:15:57.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\UserWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewUser\\UserWindow.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\UserWindow.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewUser\\UserWindow.xaml.cs",
+              "ViewState": "AQIAAGAAAAAAAAAAAAD4v3EAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:46:04.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\App.config",
+              "RelativeDocumentMoniker": "Korean\\App.config",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\App.config",
+              "RelativeToolTip": "Korean\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-05-24T05:08:55.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Authorization.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\Authorization.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\Authorization.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\Authorization.xaml",
+              "RelativeToolTip": "Korean\\View\\Authorization.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T04:48:18.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MenuUser.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\MenuUser.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewUser\\MenuUser.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\MenuUser.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewUser\\MenuUser.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:16:29.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ReserveEditAdmin.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\ReserveEditAdmin.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\ReserveEditAdmin.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\ReserveEditAdmin.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\ReserveEditAdmin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:15:33.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ReveiwsAddUser.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\ReveiwsAddUser.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewUser\\ReveiwsAddUser.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\ReveiwsAddUser.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewUser\\ReveiwsAddUser.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T04:55:26.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ReserveAdmin.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\ReserveAdmin.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\ReserveAdmin.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\ReserveAdmin.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\ReserveAdmin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:15:27.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MenuEditAdmin.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\MenuEditAdmin.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\MenuEditAdmin.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\MenuEditAdmin.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\MenuEditAdmin.xaml.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAAACYAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T09:22:38.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\Login.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\Login.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\Login.xaml",
+              "RelativeToolTip": "Korean\\View\\Login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:12:55.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Database.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\Model\\Database.edmx",
+              "RelativeDocumentMoniker": "Korean\\Model\\Database.edmx",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\Model\\Database.edmx [Diagram1]",
+              "RelativeToolTip": "Korean\\Model\\Database.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2024-05-24T08:17:45.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MenuEditAdmin.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\MenuEditAdmin.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\MenuEditAdmin.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\MenuEditAdmin.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\MenuEditAdmin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T04:54:16.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\Login.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\Login.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\Login.xaml.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAWwAYAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:59:06.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MainView.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\MainView.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\MainView.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\MainView.xaml",
+              "RelativeToolTip": "Korean\\View\\MainView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T04:55:13.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MenuUser.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\MenuUser.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewUser\\MenuUser.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\MenuUser.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewUser\\MenuUser.xaml.cs",
+              "ViewState": "AQIAAEoAAAAAAAAAAAAmwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T09:01:57.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MenuAdmin.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\MenuAdmin.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\MenuAdmin.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\MenuAdmin.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\MenuAdmin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:15:05.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ConfirmOrderAdmin.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\ConfirmOrderAdmin.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\ConfirmOrderAdmin.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\ConfirmOrderAdmin.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\ConfirmOrderAdmin.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAmwD0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:53:57.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ReviewsUser.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\ReviewsUser.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewUser\\ReviewsUser.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\ReviewsUser.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewUser\\ReviewsUser.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:17:41.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Register.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\Register.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\Register.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\Register.xaml",
+              "RelativeToolTip": "Korean\\View\\Register.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:14:08.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ConfirmOrderAdmin.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\ConfirmOrderAdmin.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\ConfirmOrderAdmin.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\ConfirmOrderAdmin.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\ConfirmOrderAdmin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:14:58.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UsersEditAdmin.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\UsersEditAdmin.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\UsersEditAdmin.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\UsersEditAdmin.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\UsersEditAdmin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T04:30:26.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AdminMessage.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\AdminMessage.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\AdminMessage.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\AdminMessage.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\AdminMessage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:14:15.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Message.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\Message.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\Message.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\Message.xaml",
+              "RelativeToolTip": "Korean\\View\\Message.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T05:13:59.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UsersEditAdmin.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\UsersEditAdmin.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\UsersEditAdmin.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\UsersEditAdmin.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\UsersEditAdmin.xaml.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAAAB0AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:29:12.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ReveiwsAddUser.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\ReveiwsAddUser.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewUser\\ReveiwsAddUser.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewUser\\ReveiwsAddUser.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewUser\\ReveiwsAddUser.xaml.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAowCAAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:59:36.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\AdminWindow.xaml",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\AdminWindow.xaml",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-24T04:53:38.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ReserveViewModel.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\ViewModel\\ReserveViewModel.cs",
+              "RelativeDocumentMoniker": "Korean\\ViewModel\\ReserveViewModel.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\ViewModel\\ReserveViewModel.cs",
+              "RelativeToolTip": "Korean\\ViewModel\\ReserveViewModel.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T05:05:23.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "KitchenWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewKitchen\\KitchenWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewKitchen\\KitchenWindow.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewKitchen\\KitchenWindow.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewKitchen\\KitchenWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:26:38.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ReserveAdmin.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\ReserveAdmin.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\ReserveAdmin.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\ReserveAdmin.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\ReserveAdmin.xaml.cs",
+              "ViewState": "AQIAAEkAAAAAAAAAAAAhwFoAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:26:16.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UsersAdmin.xaml.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\UsersAdmin.xaml.cs",
+              "RelativeDocumentMoniker": "Korean\\View\\ViewAdmin\\UsersAdmin.xaml.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\\u041A\u0423\u0420\u0421\u0410\u0427_\u041E\u041E\u041F\\Korean\\Korean\\View\\ViewAdmin\\UsersAdmin.xaml.cs",
+              "RelativeToolTip": "Korean\\View\\ViewAdmin\\UsersAdmin.xaml.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAuwFYAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T04:26:01.788Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

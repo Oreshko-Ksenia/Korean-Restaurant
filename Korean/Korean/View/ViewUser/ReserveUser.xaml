@@ -1,0 +1,40 @@
+﻿<UserControl x:Class="Korean.View.ViewUser.ReserveUser"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             Cursor="D:\УЧЁБА\КУРСАЧ_ООП\Korean\Korean\Materials\Onigiricursor\normal.cur"
+             xmlns:local="clr-namespace:Korean.View.ViewUser"
+             mc:Ignorable="d" 
+             d:DesignHeight="650" d:DesignWidth="950"
+             HorizontalAlignment="Center"
+             x:Name="ReserveControl">
+    <Grid>
+        <Border Grid.Column="0" Style="{StaticResource BackgroundStyleControl}" Margin="186,0,0,0">
+            <Grid x:Name="GridReserve" Width="920" Margin="0,50,0,0">
+                <ScrollViewer VerticalScrollBarVisibility="Hidden" Margin="-107,0,0,0" >
+                    <StackPanel Orientation="Vertical">
+                        <StackPanel Margin="0 0 0 50">
+                            <Image Source="D:\УЧЁБА\КУРСАЧ_ООП\Korean\Korean\Materials\Tables\1.jpg" Height="228" Width="466"/>
+                            <Button Style="{StaticResource round}" Content="1" Click="Button_Click" Height="53"/>
+                        </StackPanel>
+                        <StackPanel>
+                            <Image  Source="D:\УЧЁБА\КУРСАЧ_ООП\Korean\Korean\Materials\Tables\2.jpg" Height="228" Width="466"/>
+                            <Button Style="{StaticResource round}" Content="2" Click="Button_Click_1"/>
+                        </StackPanel>
+                        <StackPanel Margin="0 0 0 50">
+                            <Image  Source="D:\УЧЁБА\КУРСАЧ_ООП\Korean\Korean\Materials\Tables\3.jpg" Height="228" Width="466"/>
+                            <Button Style="{StaticResource round}" Content="3" Click="Button_Click_2"/>
+                        </StackPanel>
+
+                        <StackPanel>
+                            <Image  Source="D:\УЧЁБА\КУРСАЧ_ООП\Korean\Korean\Materials\Tables\4.jpg" Height="228" Width="466"/>
+                            <Button Style="{StaticResource round}" Content="4" Click="Button_Click_3" RenderTransformOrigin="0.618,0.592"/>
+                        </StackPanel>
+                    </StackPanel>
+
+                </ScrollViewer>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>
